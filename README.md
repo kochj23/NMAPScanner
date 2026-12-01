@@ -12,6 +12,17 @@ A native macOS network security scanner that wraps nmap in a modern SwiftUI inte
 
 ---
 
+<!-- watch-it-play:start -->
+## See it in action
+
+A narrated tour of NMAPScanner (Nova's AI voice; all data on screen is synthetic sample data).
+
+**[NMAPScanner: port scanning and AI threat analysis on a Mac](https://www.youtube.com/watch?v=tw0WMR8gJZE)**
+
+<a href="https://www.youtube.com/watch?v=tw0WMR8gJZE"><img src="https://img.youtube.com/vi/tw0WMR8gJZE/hqdefault.jpg" width="640" alt="NMAPScanner: port scanning and AI threat analysis on a Mac"></a>
+
+<!-- watch-it-play:end -->
+
 ## Features
 
 | Feature | Description |
